@@ -7,7 +7,12 @@ function isValidEmail(value) {
 }
 
 function isStrongPassword(value) {
-  return typeof value === "string" && value.length >= 8;
+  return (
+    typeof value === "string" &&
+    value.length >= 8 &&
+    /[A-Za-z]/.test(value) &&
+    /[0-9]/.test(value)
+  );
 }
 
 module.exports = { isNonEmptyString, isValidEmail, isStrongPassword };

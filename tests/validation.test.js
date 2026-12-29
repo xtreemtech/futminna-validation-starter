@@ -14,9 +14,11 @@ test("rejects empty and non-string values", () => {
 test("validates email format", () => {
   assert.equal(isValidEmail("daniel@futminna.edu.ng"), true);
   assert.equal(isValidEmail("not-an-email"), false);
+  assert.equal(isValidEmail(""), false);
 });
 
-test("requires passwords of at least 8 characters", () => {
+test("requires passwords of at least 8 characters with letters and numbers", () => {
   assert.equal(isStrongPassword("password123"), true);
   assert.equal(isStrongPassword("short"), false);
+  assert.equal(isStrongPassword("onlyletters"), false);
 });
