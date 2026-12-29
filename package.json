@@ -1,0 +1,14 @@
+{
+  "name": "futminna-validation-starter",
+  "version": "1.0.0",
+  "description": "Starter repository for SWE311 Lab 3 fork-and-pull and CI workflow",
+  "main": "src/validation.js",
+  "scripts": {
+    "lint": "eslint src tests",
+    "test": "node --test tests/"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "eslint": "^9.0.0"
+  }
+}
